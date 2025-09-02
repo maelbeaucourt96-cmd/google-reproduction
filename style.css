@@ -1,0 +1,53 @@
+header {
+  display: flex;            
+  justify-content: flex-end; 
+  padding: 15px;          
+}
+
+
+header a {
+  margin-left: 15px;       /* espace entre les liens */
+  text-decoration: none;   /* enleve le soulignement */
+  color: black;            /* couleur du texte */
+  font-size: 14px;         /* taille un peu plus petite */
+}
+
+main {
+  display: flex;              /* active Flexbox */
+  flex-direction: column;     /* organise les éléments en colonne (logo, barre, boutons) */
+  align-items: center;        /* centre horizontalement */
+      margin-top: 100px;      /* espace vers le bas pour descendre le logo */
+}
+
+.search-box input {
+  width: 500px;              /* largeur de la barre */
+  padding: 12px 20px;        /* espace intérieur (haut/bas = 12px, gauche/droite = 20px) */
+  border-radius: 60px;       /* coins arrondis */
+  border: 1px solid #dcdcdc; /* fine bordure grise */
+  margin-top: 20px;          /* espace au-dessus (par rapport au logo) */
+  font-size: 16px;           /* taille du texte qu’on tape dedans */
+}
+
+.buttons {
+  margin-top: 20px; /* espace entre la barre de recherche et les boutons */
+}
+
+.buttons button {
+  padding: 10px 20px;       /* espace intérieur (haut/bas = 10px, gauche/droite = 20px) */
+  margin: 5px;              /* espace autour de chaque bouton */
+  border: 1px solid #f2f2f2; /* fine bordure grise claire */
+  border-radius: 4px;       /* coins arrondis */
+  background-color: #f8f9fa; /* fond gris clair */
+  cursor: pointer;          /* change le curseur en main  */
+}
+
+.buttons button:hover {
+  border: 1px solid #c6c6c6;
+}
+
+footer {
+  position: fixed; /* reste collé à l’écran */
+  bottom: 0;       /* collé au bas */
+  left: 0;         /* collé au bord gauche */
+  width: 100%;     /* prend toute la largeur */
+}
